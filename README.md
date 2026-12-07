@@ -22,8 +22,6 @@ Use the following filenames without download or copy suffixes. Keep spelling, ca
 
 Despite the `_14B` suffix, files 04–06 are configured for **four model sizes: 1.5B, 3B, 7B, and 14B**.
 
-### Opening file 03 in Colab
-
 ## 2. CPU versus GPU: all six workflow files
 
 Select the runtime **before** running a notebook. In Colab, use **Runtime → Change runtime type** and choose a CPU runtime or a GPU hardware accelerator as indicated below.
@@ -295,11 +293,9 @@ For reproducible reporting, retain the exact notebooks, SCT data, ClinGraph inpu
 
 | Problem | What to check |
 | --- | --- |
-| Project directory missing | Confirm `My Drive/Med262FinalProject` exists and replace every uppercase `MED262FinalProject` path in the workflow files. Mount the correct Drive account. |
 | Input CSV missing | Rename the dataset to `sct_cleaned_full.csv` and place it directly in the project folder. |
 | File 02 cannot see Drive | Add and run the Drive mount cell before its first existing cell. |
 | ClinGraph pickle missing | Supply both required `.pkl` files in `My Drive/ClinGraph/`; they are not included in the seven-file bundle. |
-| File 03 will not open in Colab | Rename a copy from `.json` to `.ipynb`, then open that notebook copy. |
 | Missing Transformers or bitsandbytes in file 04 | Run the dependency installation cell before any existing import cells. Restart and rerun setup if prompted. |
 | CUDA assertion fails | Choose a GPU runtime for steps 02, 04, and 05, then rerun setup. |
 | GPU out of memory | Free other GPU allocations, reconnect to a fresh GPU runtime, or use a GPU with more memory; retain checkpoints and resume with the same configuration. |
