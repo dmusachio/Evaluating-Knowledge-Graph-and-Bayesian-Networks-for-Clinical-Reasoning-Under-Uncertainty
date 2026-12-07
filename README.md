@@ -24,8 +24,6 @@ Despite the `_14B` suffix, files 04–06 are configured for **four model sizes: 
 
 ### Opening file 03 in Colab
 
-`03_BN_To_Info.json` is notebook-format JSON containing `cells`, `metadata`, and `nbformat`; it is not just a model configuration file. For Colab, rename a local copy to **`03_BN_To_Info.ipynb`**, then open that copy as a notebook. Changing the extension does not change its contents. The repository may retain the supplied `.json` filename.
-
 ## 2. CPU versus GPU: all six workflow files
 
 Select the runtime **before** running a notebook. In Colab, use **Runtime → Change runtime type** and choose a CPU runtime or a GPU hardware accelerator as indicated below.
@@ -34,7 +32,7 @@ Select the runtime **before** running a notebook. In Colab, use **Runtime → Ch
 | --- | --- | --- | --- |
 | 01 | `01_Questions_To_Concepts.ipynb` | **CPU** | GPT-5 mini runs through the OpenAI API. Local work consists of data preparation, validation, and saving. |
 | 02 | `02_KG_Extraction.ipynb` | **GPU** | BioLORD embeddings explicitly require CUDA in the supplied code. Keep the GPU runtime for the full notebook because later cells reuse the graph and embedding objects in memory. |
-| 03 | `03_BN_To_Info.json`, opened as `.ipynb` | **CPU** | Bayesian network construction, pgmpy inference, validation, and information gain calculations run on CPU. The appended GPT-5 mini evidence extraction uses the API. |
+| 03 | `03_BN_To_Info.ipynb` | **CPU** | Bayesian network construction, pgmpy inference, validation, and information gain calculations run on CPU. The appended GPT-5 mini evidence extraction uses the API. |
 | 04 | `04_GraphRag_Experiment_14B.ipynb` | **GPU** | Runs Qwen2.5 locally with bitsandbytes 4-bit quantization and explicitly asserts CUDA availability. |
 | 05 | `05_Bayesian_14B.ipynb` | **GPU** | Runs the same local Qwen models with BN evidence and explicitly requires CUDA. |
 | 06 | `06_visualization_14B.ipynb` | **CPU** | Loads saved results, runs statistical analyses, and creates plots. It does not load Qwen. |
