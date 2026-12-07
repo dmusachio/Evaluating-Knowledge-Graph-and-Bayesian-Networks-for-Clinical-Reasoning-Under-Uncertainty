@@ -14,7 +14,7 @@ Use the following filenames without download or copy suffixes. Keep spelling, ca
 | --- | --- |
 | `01_Questions_To_Concepts.ipynb` | Normalize SCT scoring and extract clinical concepts using GPT-5 mini. |
 | `02_KG_Extraction.ipynb` | Map concepts to PrimeKG and ClinGraph, retrieve and rank graph paths, and select relevant evidence. |
-| `03_BN_To_Info.json` | Contains a complete Jupyter notebook: build and validate the pediatric Bayesian network, extract question evidence, and export BN context. |
+| `03_BN_To_Info.ipynb` | Contains a complete Jupyter notebook: build and validate the pediatric Bayesian network, extract question evidence, and export BN context. |
 | `04_GraphRag_Experiment_14B.ipynb` | Evaluate prompt only, automatic GraphRAG, and selective GraphRAG on all 174 questions. |
 | `05_Bayesian_14B.ipynb` | Evaluate three BN augmentation conditions on the 28 pediatric questions. |
 | `06_visualization_14B.ipynb` | Analyze results, calculate paired comparisons, and generate figures and tables. |
