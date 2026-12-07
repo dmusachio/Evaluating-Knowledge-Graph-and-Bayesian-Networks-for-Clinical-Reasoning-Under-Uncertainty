@@ -4,7 +4,7 @@ This project evaluates whether external knowledge graph evidence and pediatric B
 
 The workflow is designed for **Google Colab with Google Drive storage**. It includes 174 SCT questions, with a predefined subset of 28 pediatric questions used for Bayesian network experiments. Models return a single integer from −2 to +2 and receive the corresponding normalized SCT partial-credit score.
 
-> **Start here:** Create a folder named **`Med262FinalProject` directly inside Google Drive → My Drive**, then upload **all seven project files** into that folder. The supplied code uses `MED262FinalProject`; replace that folder name with `Med262FinalProject` everywhere it appears in the six workflow files before running them. Paths are case-sensitive.
+> **Start here:** Create a folder named **`MED262FinalProject` directly inside Google Drive → My Drive**, then upload **all seven project files** into that folder. 
 
 ## 1. Repository files
 
