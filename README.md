@@ -296,13 +296,16 @@ It prepares the following manuscript outputs:
 | --- | --- |
 | Table 1 | Paired GraphRAG performance comparisons on all 174 items. |
 | Table 2 | Retrieval coverage, path retention, and answer-generation input-token utilization. |
-| Table 3 | Incremental contribution of BN evidence within the pediatric subset. |
+| Table 3 | Incremental contribution of BN evidence within the 28-item pediatric subset. |
 | Figure S1 | Concept mapping coverage, path counts, and evidence availability. |
 | Figure S2 | GraphRAG performance changes stratified by retained versus rejected graph evidence. |
 | Figure S3 | BN performance changes stratified by availability of a supported update. |
-| Figure S4 | Aggregate performance variability across repeated generations for the full and pediatric datasets. |
-| Table S1 | Absolute SCT performance, cluster-bootstrap confidence intervals, repetition variability, and input-token statistics. |
-| Table S2 | All 60 pediatric pairwise comparisons across four models, with raw and Holm-adjusted p-values. |
+| Figure S4 | Aggregate performance variability across repeated generations for the full benchmark and pediatric subset. |
+| Figure S5 | Paired augmentation effects stratified by expert-panel response entropy, with vignette-cluster bootstrap confidence intervals. |
+| Table S1A–B | Absolute SCT performance, vignette-cluster bootstrap confidence intervals, repetition variability, and input-token statistics for the full benchmark and pediatric subset. |
+| Table S2 | All 60 pediatric pairwise comparisons across four model sizes, with raw and Holm-adjusted p-values. |
+| Table S3 | Directional agreement, opposite-direction errors, magnitude errors, and extreme-response rates across augmentation conditions. |
+| Table S4 | Response changes, correction and corruption rates, partial-credit improvements and worsening, and gross and net SCT score changes following augmentation. |
 
 Tables 1, 3, and S2 reuse the statistical results from step 06; Table S1 calculates absolute-performance confidence intervals using 10,000 vignette-cluster bootstrap resamples. Validation cells expect **174 items in 75 vignettes** for the full benchmark and **28 items in 11 vignettes** for the pediatric subset. Table S2 checks the stored Holm correction across all 60 pediatric comparisons and reports discrepancies without replacing the stored values. Unlike step 06's interim analysis support, several cells in step 07 assert complete results.
 
